@@ -18,12 +18,26 @@ Como hemos mencionado anteriormente en este apartado explicaremos cada bloque de
 -Chasis
 
 Placa Arduino uno
+
+Arduino uno es una placa electrónica con un microcontrolador ATmega328 , cuenta con 14 entradas/salidas digitales, de las cuales 6 son PWM( los pines : 3,5,6,9,10,11) y otras 6 son entradas analogicas (A1,A2,A3,A4,A5,A6).También incluye un resonador cerámico de 16 MHz, un conector USB, un conector de alimentación, una cabecera ICSP y un botón de reseteo. 
+
 <p align="center">
   <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/Arduino.PNG">
 </p>
 
+Características técnicas de Arduino Uno
+- Voltaje entrada (recomendado): 7-12V
+-Voltaje entrada (limites): 6-20V
+-Digital I/O Pins: 14 (de los cuales 6 son salida PWM)
+-Entradas Analogicas: 6
+-DC Current per I/O Pin: 40 mA
+-DC Current parar 3.3V Pin: 50 mA
+-Flash Memory: 32 KB (ATmega328) de los cuales 0.5 KB son de arranque
+-SRAM: 2 KB (ATmega328)
+-EEPROM: 1 KB (ATmega328)
+ 
+Mirando a la placa desde la parte de arriba, este es el esquema de lo que puedes ver.
 
- Arduino uno es una placa electrónica con un microcontrolador ATmega328 , cuenta con 14 entradas/salidas digitales, de las cuales 6 son PWM( los pines : 3,5,6,9,10,11) y otras 6 son entradas analogicas (A1,A2,A3,A4,A5,A6).También incluye un resonador cerámico de 16 MHz, un conector USB, un conector de alimentación, una cabecera ICSP y un botón de reseteo. 
-
-
+<p align="center">
+  <img width="460" height="300" src=<p align="center">
 
