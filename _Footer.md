@@ -139,7 +139,7 @@ Incluye disipador de aluminio
 Potenciómetro de 10K
 A nivel interno, la estructura de un potenciómetro es la siguiente:
 <p align="center">
-  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h.PNG">
+  <img width="460" height="300" src="https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/potenciometro.PNG">
 </p>
 
 
