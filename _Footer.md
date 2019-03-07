@@ -66,8 +66,11 @@ esquema del ATmega 328P:
 La buena noticia es que podemos programarlo directamente en la protoboard conectando los pines TX y RX a la placa Arduino. Ojo, antes hay que quitar el Atmega328P que hay en la placa Arduino
 
 <p align="center">
-  <img width="460" height="300" src="https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/ConexionArduino.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/ConexionArduino.PNG">
 </p>
 
 
 
+<p align="center">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/Arduinoesquema.PNG">
+</p>
