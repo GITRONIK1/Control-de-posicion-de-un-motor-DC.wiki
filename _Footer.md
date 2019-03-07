@@ -166,6 +166,19 @@ Así es como se genera una señal eléctrica en forma de pulsos, conocida como m
 El esquema de la fuente con las dos salidas de 6v para los motores y 5v para el arduino:
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/regulador.PNG">
+  <img width="460" height="300" src="https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/fuente%20alimentacion.PNG">
 </p>
 
+CONSTRUCCIÓN PASO A PASO Chasis
+El material que hemos utilizado es aluminio para formar nuestro chasis.Donde irán todos los componentes que hemos explicado anteriormente : motor + encoder, y dos placas, una con el atmega y puente h y la otra para la fuente alimentación.
+Usamos metacrilato para que nadie pueda tocar  ningún componente excepto la aguja para regular la modulación angular.
+
+
+
+1-Primeramente vemos como funciona el Encoder, como poder juntarlo junto al motor y como programarlo para que nos refleje los pulsos.
+
+La codificador detecta la rotación del disco magnético y proporciona una resolución de 12 pulsos por revolución del eje del motor cuando se cuentan ambos bordes de los dos canales. 
+
+<p align="center">
+  <img width="460" height="300" src="https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/fuente%20alimentacion.PNG">
+</p>
