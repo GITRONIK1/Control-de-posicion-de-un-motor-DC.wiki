@@ -59,3 +59,4 @@ Nosotros hemos usado una placa de arduino Uno para hacer pruebas junto con un pr
  
 esquema del ATmega 328P:
 
+
