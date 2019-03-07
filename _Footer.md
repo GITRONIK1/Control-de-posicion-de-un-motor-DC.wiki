@@ -201,5 +201,22 @@ El TB6612FNG es un controlador (driver) de motores que nos permite manejar dos m
 Conexionado:
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/motor%20%2B%20encoder%20%2B%20arduino.PNG">
+  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
 </p>
+
+3-Ahora toca unir todo para que le demos un giro al motor y que nos lea los pulsos mediante el encoder. El giro lo damos gracias a el chipo TB6612FNG.
+
+Conexionado:
+<p align="center">
+  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
+</p>
+
+4-Hemos hecho un avance muy bueno pero la clave para leer una programación con distintos elementos sin que estos perjudiquen el ritmo de la programación el comando MILIS.
+
+primeramente hay que saber como programar algo básico mediante milis, nosotros hemos usado con unos leds para que se enciendan y se apagan con un tiempo.
+
+<p align="center">
+  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
+</p>
+
+
