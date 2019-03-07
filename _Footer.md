@@ -180,5 +180,15 @@ Usamos metacrilato para que nadie pueda tocar  ningún componente excepto la agu
 La codificador detecta la rotación del disco magnético y proporciona una resolución de 12 pulsos por revolución del eje del motor cuando se cuentan ambos bordes de los dos canales. 
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/fuente%20alimentacion.PNG">
+  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/encoder.PNG">
+</p>
+
+
+En este video se explica muy bien como se suelda el encoder al motor DC= https://www.youtube.com/watch?v=iwW8ozNg8xc 
+
+
+Una vez soldado el encoder con el motor procedemos hacer el conexionado con el arduino.
+
+<p align="center">
+  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/encoder.PNG">
 </p>
