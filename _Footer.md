@@ -7,10 +7,6 @@ Explicaremos como hacer paso a paso este proyecto y dando explicaciones teórica
 El objetivo inicial de este proyecto es poder manipular una flecha libremente y este automáticamente que retorne a su posición de inicio sin que este pierda ni un pulso en su camino. 
 
 
-
-
-
-
 ## MEMORIA DE FUNCIONAMIENTO
 Como hemos mencionado anteriormente en este apartado explicaremos cada bloque de materiales y herramientas usadas:
 -Placa Arduino uno						X1
@@ -22,6 +18,9 @@ Como hemos mencionado anteriormente en este apartado explicaremos cada bloque de
 -Chasis
 
 Placa Arduino uno
+<p align="center">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/Arduino.PNG">
+</p>
 
 
  Arduino uno es una placa electrónica con un microcontrolador ATmega328 , cuenta con 14 entradas/salidas digitales, de las cuales 6 son PWM( los pines : 3,5,6,9,10,11) y otras 6 son entradas analogicas (A1,A2,A3,A4,A5,A6).También incluye un resonador cerámico de 16 MHz, un conector USB, un conector de alimentación, una cabecera ICSP y un botón de reseteo. 
