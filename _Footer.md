@@ -39,5 +39,6 @@ Características técnicas de Arduino Uno
 Mirando a la placa desde la parte de arriba, este es el esquema de lo que puedes ver.
 
 <p align="center">
-  <img width="460" height="300" src=<p align="center">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/Arduinoesquema.PNG">
+</p>
 
