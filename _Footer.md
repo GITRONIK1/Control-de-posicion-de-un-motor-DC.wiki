@@ -125,6 +125,16 @@ Finalmente, el pin STBY controla el modo Standby. Debemos ponerlo en HIGH para a
 La conexión, vista desde Arduino quedaría de la siguiente forma.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/arduino%20terminales.PNG">
 </p>
 
+Características:
+Puente H dual, controla dos motores al mismo tiempo
+Voltaje de alimentación: 5V
+Motores de hasta 15V
+Consumo de corriente: 1A continuo, picos de hasta 3.2A
+Medidas: 20mm x 20mm
+Incluye disipador de aluminio 
+
+Potenciómetro de 10K
+A nivel interno, la estructura de un potenciómetro es la siguiente:
