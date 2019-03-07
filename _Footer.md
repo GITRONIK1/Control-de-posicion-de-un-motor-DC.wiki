@@ -190,5 +190,16 @@ En este video se explica muy bien como se suelda el encoder al motor DC= https:/
 Una vez soldado el encoder con el motor procedemos hacer el conexionado con el arduino.
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/encoder.PNG">
+  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/motor%20%2B%20encoder%20%2B%20arduino.PNG">
+</p>
+
+
+2-Ahora una vez puesto en funcionamiento el encoder y su lectura pondremos a girar el motor pero automaticamente mediante programacion  (esta vez sin la lectura del encoder)
+
+El TB6612FNG es un controlador (driver) de motores que nos permite manejar dos motores de corriente continua desde Arduino, variando tanto la velocidad como el sentido de giro.
+
+Conexionado:
+
+<p align="center">
+  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/motor%20%2B%20encoder%20%2B%20arduino.PNG">
 </p>
