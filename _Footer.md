@@ -122,3 +122,9 @@ Finalmente, el pin STBY controla el modo Standby. Debemos ponerlo en HIGH para a
   <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h.PNG">
 </p>
 
+La conexión, vista desde Arduino quedaría de la siguiente forma.
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h.PNG">
+</p>
+
