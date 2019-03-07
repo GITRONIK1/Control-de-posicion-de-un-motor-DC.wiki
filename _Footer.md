@@ -119,6 +119,6 @@ Para el control del módulo Los pines AIN1, AIN2 Y PWMA controlan el canal A, mi
 Finalmente, el pin STBY controla el modo Standby. Debemos ponerlo en HIGH para activar el motor. Podemos conectarlo a un pin digital de Arduino, si queremos poder activar el modo Standby, o conectarlo a VCC si queremos dejarlo permanentemente desconectado.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/ConexionArduino.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h.PNG">
 </p>
 
