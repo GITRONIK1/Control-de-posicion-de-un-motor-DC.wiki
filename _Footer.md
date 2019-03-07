@@ -70,7 +70,55 @@ La buena noticia es que podemos programarlo directamente en la protoboard conect
 </p>
 
 
+-Micro Motoreductor DC 6V:
+
+Usaremos un motor-reductor pequeño pero con una gran potencia, es de corriente continua con escobillas y dispone de una reductora de salida con relación  a 100:1. Dispone de un eje trasero del motor extendido el cual le permite colocar un sensor óptico de rotación. Ideal para aplicar encoder que configurándose nos proporcionan velocidad y posición del motor. La alimentación de este motor ideal es de 6v aunque se le puede alimentar con 9v pero se acortaria la vida de este.
+
+Dato importante a coger en cuenta es que el eje de salida puede girar a valores alimentados desde 0,5v lo cual nos proporciona el control de velocidad de 0,5v a 6v.
+
+Características:
+Voltaje nominal de funcionamiento: 6V (9V máximo)
+Relación de la reductora: 100:1
+Velocidad de giro en vacío (a 6V): 320 rpm
+Consumo en vacío (a 6V): 80mA
+Consumo en bloqueo (a 6 V): 1600mA
+Par máximo (a 6V): 2.12 Kg Cm
+Dimensiones 24 x 10 x 12 mm
+Peso: 9.6 gr
+Diámetro del eje de salida: 3 mm (dispone de un chaflán para mejorar su sujección)
+
+Encoder magnético para micro motorreductor
+El encoder provee 12 pulsos por revolución en el eje del motor y      funciona desde 2.7V a 18V.
+
+ El encoder detecta la rotación del disco magnético y proporciona una resolución de 12 pulsos por revolución del eje del motor. Para calcular los pulsos por revolución en el eje de salida del reductor debes multiplicar la relación de transmisión por 12.
+
+Una vez que los pads están soldados a los dos terminales, los cables del motor se conectan a los agujeros M1 y M2 a lo largo del borde de la placa; las cuatro pines restantes se utilizan para tomar la información de los sensores.
+
+Estos sensores son alimentados a través de las conexiones VCC y GND y aceptan un amplio rango de voltajes de alimentación, desde 2.7V a 18V. Las señales de salida de los sensores a los cuales puedes acceder a través de las conexiones OUT A y OUT B para cada canal respectivamente, te van a dar una señal de 0V a VCC (de acuerdo a la alimentación). Los sensores incluyen un comparador que previene de obtener señales con ruido y mejora mucho la señal de salida, como se puede observar en la siguiente imagen.
+
+Características:
+Voltaje de operación: 2.7 v - 18v
+Dimensiones: 10.6 mm x 11.6 mm
+Peso: 1.0 gr.
+Se venden en Pares
+
+
+
+
+
+
+
+	
+Driver puente H TB6612FNG
+El TB6612FNG es un controlador (driver) de motores que nos permite manejar dos motores de corriente continua desde Arduino, variando tanto la velocidad como el sentido de giro.También permite controlar intensidades de corriente superiores, siendo capaz de suministrar 1.2A por canal de forma continua, y 3.2A de pico. Recordar que el L298N tiene una intensidad máxima teórica de 2A, pero las pérdidas hace que en la práctica sólo pueda suministrar 0.8-1A.
+Además, el TB6612FNG no tiene la caída de tensión que sí tiene el L298N debido a sus transistores BJT, que podían llegar a ser superiores a 3V. En su lugar, el TB6612FNG se comporta como una pequeña resistencia de 0.5 Ohm.
+
+El esquema de montaje no es demasiado complicado. Por un lado, suministramos la tensión que alimentará el motor desde una fuente de alimentación externa, mediante el pin VM. La tensión máxima es de 15V.
+Además, tenemos que alimentar la electrónica del módulo mediante el pin VCC. El rango de tensión para VCC es 2.7 a 5.5V.
+Para el control del módulo Los pines AIN1, AIN2 Y PWMA controlan el canal A, mientras que los pines BIN1, BIN2, y PWMB controlan el canal B.
+Finalmente, el pin STBY controla el modo Standby. Debemos ponerlo en HIGH para activar el motor. Podemos conectarlo a un pin digital de Arduino, si queremos poder activar el modo Standby, o conectarlo a VCC si queremos dejarlo permanentemente desconectado.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/Arduinoesquema.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/ConexionArduino.PNG">
 </p>
+
