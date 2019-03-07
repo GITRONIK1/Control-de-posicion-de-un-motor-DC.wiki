@@ -140,6 +140,27 @@ Potenciómetro de 10K
 A nivel interno, la estructura de un potenciómetro es la siguiente:
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/arduino%20terminales.PNG">
+  <img width="460" height="300" src="https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/potenciometro.PNG">
 </p>
+
+Un potenciómetro son 2 resistencias conectadas en serie. A partir del nodo que se forma entre estas dos resistencias tenemos un terminal, el cual será la pata del centro en un potenciómetro de 3 patas. El símbolo utilizado para representar un potenciómetro en un diagrama de circuitos es:
+
+Es, básicamente, el símbolo de una resistencia con una flecha que nos indica que podemos variar su valor. En el caso de Gitronic utilizaremos tres potenciometros de 10K cada uno.	
+Fuente de alimentación
+Vamos a usar una fuente de alimentación para alimentar el arduino 5v y el motor a 6v. Para ello hemos diseñado una placa en la  PCB , lo más reducida posible y con la siguiente configuración: 
+
+-El primer paso es el transformador, lo alimentamos a 230v (AC) y nos proporciona 9V (DC) y 2A.
+
+-El segundo paso es el puente de diodos:
+En el caso del puente de diodos, que consta de cuatro de estos, la disposición de los mismos tiene que ser muy específica, guiándose por lo que se llama configuración de rectificación. Así es como logra terminar con una mitad de ciclo de corriente alterna de entrada, dejando pasar únicamente la otra mitad por medio del puente, pero siempre haciendo que el polo positivo y el negativo salgan por los mismos diodos para conseguir la inversión completa.
+Así es como se genera una señal eléctrica en forma de pulsos, conocida como media onda de rectificación. Para que pueda ser usada, se ha de estabilizar para que se forme una señal de corriente DC completa, como se conoce, y para lo que se suelen usar condensadores.
+ 
+-El tercer paso es un condensador de 4.700uF y 25V lo utilizamos para que ninguno de los reguladores sufra alguna imperfección
+ 
+-El cuarto paso son los dos reguladores , el 7805 y 7806. 
+
+<p align="center">
+  <img width="460" height="300" src="https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/potenciometro.PNG">
+</p>
+
 
