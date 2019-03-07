@@ -42,3 +42,20 @@ Mirando a la placa desde la parte de arriba, este es el esquema de lo que puedes
   <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/Arduinoesquema.PNG">
 </p>
 
+Empezando según las agujas del reloj:
+-Terminal de referencia analógica (naranja)
+-Tierra digital (verde claro)
+-Terminales digitales 2-13 (verde)
+-Terminales digitales 0-1/ E/S serie – TX/RX (verde oscuro) – Estos pines no se pueden utilizar como e/s digitales (digitalRead() y digitalWrite()) si estás utilizando comunicación serie (por ejemplo Serial.begin).
+-Botón de reinicio – S1 (azul oscuro)
+-Programador serie en circuito “In-circuit Serial Programmer” o “ICSP” (azul celeste).
+-Terminales de entrada analógica 0-5 (azul claro)
+-Terminales de alimentación y tierra (alimentación: naranja, tierras: naranja claro)
+-Entrada de alimentación externa (9-12VDC) – X1 (rosa)
+-Selector de alimentación externa o por USB (coloca un jumper en los dos pines más cercanos de la alimentación que quieras) – SV1 (púrpura). En las versiones nuevas de Arduino la selección de alimentación es automática por lo que puede que no tengas este selector.
+-USB (utilizado para subir programas a la placa y para comunicaciones serie entre la placa y el ordenador; puede utilizarse como alimentación de la placa) (amarillo)
+ 
+Nosotros hemos usado una placa de arduino Uno para hacer pruebas junto con un protoboard pero a la hora del montaje final hemos decidido poner el ATmega 328P independientemente de la placa arduino ya que así reduciremos el espacio y podremos crear nuestro circuito mediante la PCB y que todos los elementos queden unidos sin necesitar “cables”.
+ 
+esquema del ATmega 328P:
+
