@@ -246,3 +246,7 @@ PRESUPUESTO
 
 Hemos usado un ATM 328 y para cargar el programa hemos usado arduino uno
 
+<p align="center">
+  <img width="460" height="300" src="https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/Arduino.PNG">
+</p>
+
