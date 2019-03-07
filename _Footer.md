@@ -3,7 +3,7 @@ La empresa Gitronik constituido por Tomas y Joseba ha hecho un proyecto el cual 
 
 Explicaremos como hacer paso a paso este proyecto y dando explicaciones teóricas y prácticas de cada bloque que tiene.
 
-##OBJETIVO
+## OBJETIVO
 El objetivo inicial de este proyecto es poder manipular una flecha libremente y este automáticamente que retorne a su posición de inicio sin que este pierda ni un pulso en su camino. 
 
 
@@ -11,17 +11,18 @@ El objetivo inicial de este proyecto es poder manipular una flecha libremente y 
 
 
 
-##MEMORIA DE FUNCIONAMIENTO
+## MEMORIA DE FUNCIONAMIENTO
 Como hemos mencionado anteriormente en este apartado explicaremos cada bloque de materiales y herramientas usadas:
 -Placa Arduino uno						X1
 -Micro Motoreductor DC 6V					X1
--Encoder magnético para micro motorreductor		X1
--Driver puente H TB6612FNG.				X1
+-Encoder magnético para micro motorreductor		        X1
+-Driver puente H TB6612FNG.				        X1
 -Potenciómetro de 10K						X3
--Fuente de alimentación					X1
+-Fuente de alimentación					        X1
 -Chasis
 
 Placa Arduino uno
+
 
  Arduino uno es una placa electrónica con un microcontrolador ATmega328 , cuenta con 14 entradas/salidas digitales, de las cuales 6 son PWM( los pines : 3,5,6,9,10,11) y otras 6 son entradas analogicas (A1,A2,A3,A4,A5,A6).También incluye un resonador cerámico de 16 MHz, un conector USB, un conector de alimentación, una cabecera ICSP y un botón de reseteo. 
 
