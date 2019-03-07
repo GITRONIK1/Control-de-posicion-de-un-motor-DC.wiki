@@ -227,3 +227,22 @@ Programación:
   <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
 </p>
 
+6-Ahora aplicaremos ese código de Milis pero ha los motores haciéndolos mover los motores a los lados mediante el tiempo de Milis.  Le hemos unido el encoder para que haga la lectura también en el monitor serie.
+
+<p align="center">
+  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
+</p>
+
+7-Finalmente le ponemos el PID en su totalidad para que corrija totalmente el PROPORCIONAL, INTEGRAL Y DERIVATIVO.
+
+PUESTA EN MARCHA Y AJUSTES
+Para la puesta en marcha tenemos dos hitos . El primero es la programación de arduino ,es un programa complejo y que lo hemos tenido que ajustar hasta conseguir lograr el objetivo que queremos , que sea lo más exacto posible y que no  pierda ningún pulso del encoder.
+El segundo hito es la parte mecanica y electronica de nuestro reto. Todo lo que conlleva placas,soldaduras,chasis... 
+Para ello hemos ido haciendo cada bloque por separado y al final los hemos juntado para finalizar nuestro proyecto , un controlador PID. La mayor dificultad es que lo hemos tenido que hacer lo más reducido posible , hasta conseguir que nos gustase el resultado de todo el conjunto.
+
+
+PRESUPUESTO
+     Para nuestro proyecto hemos sido minimalistas usando los recursos que teníamos a nuestro alcance pero haremos el presupuesto del hipotético caso de que hubiésemos comprado todos los componentes para hacer nuestro proyecto.
+
+Hemos usado un ATM 328 y para cargar el programa hemos usado arduino uno
+
