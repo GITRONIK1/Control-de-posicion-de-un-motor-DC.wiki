@@ -60,7 +60,7 @@ Nosotros hemos usado una placa de arduino Uno para hacer pruebas junto con un pr
 esquema del ATmega 328P:
 
 <p align="center">
-  <img width="460" height="300" src="https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/atmg.PNG">
+  <img width="460" height="300" src="https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/atmg.PNG">
 </p>
 
 
