@@ -216,7 +216,13 @@ Conexionado:
 primeramente hay que saber como programar algo básico mediante milis, nosotros hemos usado con unos leds para que se enciendan y se apagan con un tiempo.
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
+  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/arduino%20y%20led.PNG">
 </p>
 
+5- Ahora le aplicaremos el Milis visto anteriormente pero para la lectura del encoder.
+
+Programación:
+<p align="center">
+  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
+</p>
 
