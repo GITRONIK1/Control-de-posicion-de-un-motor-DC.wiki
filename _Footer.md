@@ -286,8 +286,52 @@ Para acabar con el chasis hemos colocado alguna piezas de madera , para que el d
   <img width="460" height="300" src="https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/plancha%20madera.PNG">
 </p>
 
+
 El transformador lo necesitamos para diseñar la fuente de alimentación
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/plancha%20madera.PNG">
+  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/transformador.PNG">
 </p>
+
+Total precio:
+-Arduino :            13.39$
+-Puente H:           0,92$
+-Motor:                15,79$
+-Encoder:             4,04$
+-Tira cables:         0,97$
+-Aluminio:             7,75$
+-Metacrilato:         2,24$
+-Madera:              0,81
+-Transformador:   6,55$
+
+-Total Presupuesto: 38.62$              Iva más gastos de envío incluido.
+
+CONCLUSIONES
+El comienzo del reto fue complicado , ya que hemos utilizado arduino pero no al nivel de hacer un controlador PID. Por este motivo las primeras semanas fueron complicadas pero con el paso del tiempo y los consejos de nuestro profesor hemos sido capaces de hacerlo, entenderlo y de estar satisfechos con el trabajo que hemos realizado. 
+
+8.REFERENCIAS
+
+-Aquí pondremos la información de la placa del arduino: 
+
+http://www.iescamp.es/miarduino/2016/01/21/placa-arduino-uno/ 
+
+- La primera referencia a sido un video en youtube de un controlador PID , nos llamó la atención y nuestro profesor nos propuso hacerlo . Nuestra respuesta fue que si , aquí os dejamos el link
+https://www.youtube.com/watch?v=fusr9eTceEo&t=99s
+
+-La información sobre controlador PID es muy escasa , indagando encontramos al creador y diseñador del video del que hemos hablando anteriormente. Su nombre es Gregory L.Holst , mejor que veais las cosas que a creado , un autentico crack .
+http://www.gregoryholst.com/
+
+-Para hacer el ATmega 328P independientemente del arduino se puede mirar en este link que explica completamente como quemar y poder hacer las conexiones.
+
+http://www.digilogic.es/atmega328p-independiente-de-arduino-standalone/ 
+
+ -Donde mayor problemas hemos tenido a sido en la programación de arduino , donde no teniamos ningun tipo de referencia , ya que Gregory no da ninguna información de lo que ha creado . 
+
+
+
+
+
+-Hemos tenido los consejos y ayuda de nuestro profesor y esa es nuestra mayor referencia .  Las fuentes de información que hemos encontrado en internet eran malas , ya que en el video hacen una cosa y cuando lo pruebas tu mismo hacen otra cosa. Por lo tanto nuestra única y gran referencia la hemos tenido en DonBosco..
+
+
+
