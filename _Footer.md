@@ -279,3 +279,10 @@ Para diseñar el chasis de nuestro controlador PID hemos escogido aluminio . Ya 
 <p align="center">
   <img width="460" height="300" src="https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/tira%20cables.PNG">
 </p>
+
+Para acabar con el chasis hemos colocado alguna piezas de madera , para que el diseño quede los más compacto posible .
+
+<p align="center">
+  <img width="460" height="300" src="https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/tira%20cables.PNG">
+</p>
+
