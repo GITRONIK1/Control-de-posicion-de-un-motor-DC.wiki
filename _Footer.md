@@ -258,4 +258,6 @@ Para controlar el giro del motor hemos usado el chip TB6612FNG que es el puente 
 
 Para girar el motor necesitamos un motor y para contar las vueltas que da el motor utilizamos un encoder . El motor es un motor pololu de 6v 1100rpm y 100mA
 
-
+<p align="center">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h.PNG">
+</p>
