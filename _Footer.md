@@ -250,6 +250,9 @@ Hemos usado un ATM 328 y para cargar el programa hemos usado arduino uno
   <img width="460" height="300" src="https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuestoWiki/Arduino.PNG">
 </p>
 
+Para controlar el giro del motor hemos usado el chip TB6612FNG que es el puente h.
+
 <p align="center">
-  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/Arduino.PNG">
+  <img width="460" height="300" src="https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuestoWiki/Arduino.PNG">
 </p>
+
