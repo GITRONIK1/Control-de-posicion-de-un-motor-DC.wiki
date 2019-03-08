@@ -271,6 +271,11 @@ El precio del encoder es el par , para nuestro proyecto necesitamos uno
 Para hacer algunas conexiones hemos usado algunos cables.
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/encoder.PNG">
+  <img width="460" height="300" src="https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/tira%20cables.PNG">
 </p>
 
+Para diseñar el chasis de nuestro controlador PID hemos escogido aluminio . Ya que es un material consistente y estéticamente bonito.
+
+<p align="center">
+  <img width="460" height="300" src="https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/tira%20cables.PNG">
+</p>
