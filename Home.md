@@ -9,8 +9,8 @@ El objetivo inicial de este proyecto es poder manipular una flecha libremente y 
 
 ## MEMORIA DE FUNCIONAMIENTO
 Como hemos mencionado anteriormente en este apartado explicaremos cada bloque de materiales y herramientas usadas:
--Placa Arduino uno						X1
--Micro Motoreductor DC 6V					X1
+-Placa Arduino uno						X1<br/>
+-Micro Motoreductor DC 6V					X1<br/>
 -Encoder magnético para micro motorreductor		        X1
 -Driver puente H TB6612FNG.				        X1
 -Potenciómetro de 10K						X3
@@ -60,7 +60,7 @@ Nosotros hemos usado una placa de arduino Uno para hacer pruebas junto con un pr
 esquema del ATmega 328P:
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/atmg.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/atmg.PNG">
 </p>
 
 La buena noticia es que podemos programarlo directamente en la protoboard conectando los pines TX y RX a la placa Arduino. Ojo, antes hay que quitar el Atmega328P que hay en la placa Arduino
@@ -139,7 +139,7 @@ Incluye disipador de aluminio
 ## Potenciómetro de 10K
 A nivel interno, la estructura de un potenciómetro es la siguiente:
 <p align="center">
-  <img width="460" height="300" src="https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/potenciometro.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/potenciometro.PNG">
 </p>
 
 
