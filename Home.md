@@ -161,7 +161,7 @@ Así es como se genera una señal eléctrica en forma de pulsos, conocida como m
 -El cuarto paso son los dos reguladores , el 7805 y 7806. 
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/regulador.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/regulador.PNG">
 </p>
 
 El esquema de la fuente con las dos salidas de 6v para los motores y 5v para el arduino:
@@ -181,7 +181,7 @@ Usamos metacrilato para que nadie pueda tocar  ningún componente excepto la agu
 La codificador detecta la rotación del disco magnético y proporciona una resolución de 12 pulsos por revolución del eje del motor cuando se cuentan ambos bordes de los dos canales. 
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/encoder.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/encoder.PNG">
 </p>
 
 
@@ -191,7 +191,7 @@ En este video se explica muy bien como se suelda el encoder al motor DC= https:/
 Una vez soldado el encoder con el motor procedemos hacer el conexionado con el arduino.
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/motor%20%2B%20encoder%20%2B%20arduino.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/motor%20%2B%20encoder%20%2B%20arduino.PNG">
 </p>
 
 
@@ -202,14 +202,14 @@ El TB6612FNG es un controlador (driver) de motores que nos permite manejar dos m
 Conexionado:
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
 </p>
 
 3-Ahora toca unir todo para que le demos un giro al motor y que nos lea los pulsos mediante el encoder. El giro lo damos gracias a el chipo TB6612FNG.
 
 Conexionado:
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
 </p>
 
 4-Hemos hecho un avance muy bueno pero la clave para leer una programación con distintos elementos sin que estos perjudiquen el ritmo de la programación el comando MILIS.
@@ -217,20 +217,20 @@ Conexionado:
 primeramente hay que saber como programar algo básico mediante milis, nosotros hemos usado con unos leds para que se enciendan y se apagan con un tiempo.
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/arduino%20y%20led.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/arduino%20y%20led.PNG">
 </p>
 
 5- Ahora le aplicaremos el Milis visto anteriormente pero para la lectura del encoder.
 
 Programación:
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
 </p>
 
 6-Ahora aplicaremos ese código de Milis pero ha los motores haciéndolos mover los motores a los lados mediante el tiempo de Milis.  Le hemos unido el encoder para que haga la lectura también en el monitor serie.
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesProyecto/puente%20h%20%2C%20pila%20%2C%20motor%20%2C%20encoder%20y%20arduino.PNG">
 </p>
 
 7-Finalmente le ponemos el PID en su totalidad para que corrija totalmente el PROPORCIONAL, INTEGRAL Y DERIVATIVO.
@@ -247,50 +247,50 @@ Para ello hemos ido haciendo cada bloque por separado y al final los hemos junta
 Hemos usado un ATM 328 y para cargar el programa hemos usado arduino uno
 
 <p align="center">
-  <img width="460" height="300" src="https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuestoWiki/Arduino.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuestoWiki/Arduino.PNG">
 </p>
 
 Para controlar el giro del motor hemos usado el chip TB6612FNG que es el puente h.
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/puente%20h.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/puente%20h.PNG">
 </p>
 
 Para girar el motor necesitamos un motor y para contar las vueltas que da el motor utilizamos un encoder . El motor es un motor pololu de 6v 1100rpm y 100mA
 
 <p align="center">
-  <img width="460" height="300" src="https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/motor.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/motor.PNG">
 </p>
 
 El precio del encoder es el par , para nuestro proyecto necesitamos uno
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/encoder.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/encoder.PNG">
 </p>
 
 Para hacer algunas conexiones hemos usado algunos cables.
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/tira%20cables.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/tira%20cables.PNG">
 </p>
 
 Para diseñar el chasis de nuestro controlador PID hemos escogido aluminio . Ya que es un material consistente y estéticamente bonito.
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/tira%20cables.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/tira%20cables.PNG">
 </p>
 
 Para acabar con el chasis hemos colocado alguna piezas de madera , para que el diseño quede los más compacto posible .
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/plancha%20madera.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/plancha%20madera.PNG">
 </p>
 
 
 El transformador lo necesitamos para diseñar la fuente de alimentación
 
 <p align="center">
-  <img width="460" height="300" src="https://https://https://https://https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/transformador.PNG">
+  <img width="460" height="300" src="https://github.com/GITRONIK1/Control-de-posicion-de-un-motor-DC/blob/master/ImagenesPresupuesto/ImagenesPresupuesto%20Wiki/transformador.PNG">
 </p>
 
 ### Total precio:
